@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --color-darkpurple: #210F37;
+  --color-darkpink: #4F1C51;
+  --color-orange: #A55B4B;
+  --color-yellow: #DCA06D;
+  --color-dark: #09122C;
+  --color-text-color: #e9e6ca;
+}
+
+@layer components {
+  .flex {
+    @apply flex justify-center items-center
+  }
+
+  .button {
+    @apply  hover:border-2 hover:border-double hover:scale-105;
+  }
+}
+
+body {
+  background-color: #0d0a15;
+  color: #e9e6ca;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: medium;
+}
+
